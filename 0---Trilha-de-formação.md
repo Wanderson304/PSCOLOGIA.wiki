@@ -1,10 +1,19 @@
 **Trilha de formação**
 
+**Básica**
+
 1 - Graduação em Psicologia <br>
 2 - Pós em Psicologia Clinica <br>
+
+**Intermediária**
+
 3 - Pós em Psicanálise <br>
-4 - Pós em Neuropsicologia <br>
-5 - Pós em psicologia da saúde <br>
+4 - Pós em Psicopatologia <br>
+
+**Avançada**
+
+5 - Pós em Neuropsicologia <br>
+6 - Pós em psicologia da saúde <br>
 
 **Outros**
 
