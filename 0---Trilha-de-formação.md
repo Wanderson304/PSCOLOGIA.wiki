@@ -2,8 +2,8 @@
 
 **Básica**
 
-1 - Graduação em Psicologia <br>
-2 - Pós em Psicologia Clinica <br>
+1 - Graduação em Psicologia - _**Pesquise uma boa escola**_<br>
+2 - Pós em Psicologia Clinica - _**Tente fazer em uma escola conceituada**_<br>
 
 **Intermediária**
 
