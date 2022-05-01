@@ -91,9 +91,9 @@
 
 **Psciologia CLínica**
 
-01 - []() <br>
-02 - []() <br>
-03 - []() <br>
+01 - [(Fundamentos de Psicologia Clínica) Vídeo-aula 01 (Freud, "Psicoterapia" + Significações da clínica)](https://www.youtube.com/watch?v=n07AfpYqLCU&list=PLeGifasoQys9PNSuEQy84OpbWHoU0d1TS) <br>
+02 - [Introdução à psicologia clínica contemporânea](https://www.udemy.com/course/introducao-a-psicologia-clinica-contemporanea/) <br>
+03 - [Psicologia Clínica](https://www.udemy.com/course/intervencao-psicologica-em-saude-mental/) <br>
 
 **Livro 01:** []() <br>
 **Livro 01:** []() <br>
