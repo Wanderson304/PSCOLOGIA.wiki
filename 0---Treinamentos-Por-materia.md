@@ -43,8 +43,6 @@
 
 **Avaliação Psicológica**
 
-**Psicanálise**
-
 **Metodologia de Pesquisa**
 
 **Psicologia Behaviorista**
@@ -61,17 +59,28 @@
 
 **Psicologia Sócio-Histórica**
 
+**Psicanálise**
+
+01 - [Curso de Psicanálise](https://www.youtube.com/watch?v=vnwdjBKymPo&list=PLZxyKUGqRJnT01F3Fstkzo7kHjjfQQZfn) <br>
+02 - [Formação em Psicanálise](https://www.youtube.com/watch?v=PCyHNdrksDQ&list=PLtSRxO6HiP3TUSXO1iWDnFQ7Blgr5pHoW) <br>
+03 - [Formação em Psicanálise II](https://www.udemy.com/course/psicanalise/) <br>
+
+**Livro 01:** [Fundamentos Psicanalíticos: Teoria, Técnica e Clínica - Uma Abordagem Didática Capa](https://www.amazon.com.br/Fundamentos-Psicanal%C3%ADticos-Teoria-T%C3%A9cnica-Cl%C3%ADnica/dp/8573074825/ref=asc_df_8573074825/?tag=googleshopp00-20&linkCode=df0&hvadid=379699382131&hvpos=&hvnetw=g&hvrand=6001780824772162296&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1031811&hvtargid=pla-386829759299&psc=1) <br>
+**Livro 02:** [Manual de Técnica Psicanalítica: Uma Re-Visão ](https://www.amazon.com.br/Manual-T%C3%A9cnica-Psicanal%C3%ADtica-Uma-Re-Vis%C3%A3o/dp/8536302828/ref=asc_df_8536302828/?tag=googleshopp00-20&linkCode=df0&hvadid=379792332146&hvpos=&hvnetw=g&hvrand=6001780824772162296&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1031811&hvtargid=pla-389391345595&psc=1) <br>
+
 **Psicopatologia**
 
 01 - [Psicopatologia I](https://www.youtube.com/watch?v=-ebNL5BQei8&list=PLgCAt1Va9KWyKM1n-Whnu8HxcUUi9y9Ti) <br>
 02 - [Psicopatologia II](https://www.youtube.com/watch?v=UH4lACkgRWg&list=PLgCAt1Va9KWwAW8l8xnkwYqGI9mw_tg2E) <br>
 03 - [Curso de Psicopatologia dos Transtornos Mentais](https://www.udemy.com/course/curso-de-psicopatologia-dos-transtornos-mentais/) <br> 
 04 - [Psicopatologia e Psicofarmacologia no contexto hospitalar](https://www.udemy.com/course/psicopatologia-e-psicofarmacologia-no-contexto-hospitalar/) <br> 
+05 - [Psicofármacos Para Psicólogos](https://www.udemy.com/course/psicofarmacos-para-psicologos/) <br>
+
 
 **Livro 01:** [Psicopatologia: uma abordagem integrada](https://www.amazon.com.br/Psicopatologia-abordagem-integrada-David-Barlow/dp/655558002X/ref=asc_df_655558002X/?tag=googleshopp00-20&linkCode=df0&hvadid=379792332146&hvpos=&hvnetw=g&hvrand=8695564846512550970&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1031811&hvtargid=pla-1232634256003&psc=1) <br>
 **Livro 02:** [Manual de Psicopatologia](https://www.amazon.com.br/Manual-Psicopatologia-Elie-CHENIAUX/dp/8527736675/ref=asc_df_8527736675/?tag=googleshopp00-20&linkCode=df0&hvadid=379707127852&hvpos=&hvnetw=g&hvrand=8695564846512550970&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1031811&hvtargid=pla-996549253678&psc=1) <br>
 
-**Avaliação Pscologica**
+**Avaliação Pscológica**
 
 01 - [Técnicas de Avaliação dos Transtornos Mentais](https://www.udemy.com/course/tecnicas-de-avaliacao-dos-transtornos-mentais/) <br>
 02 - [Análise Experimental do Comportamento](https://www.amazon.com.br/Princ%C3%ADpios-B%C3%A1sicos-An%C3%A1lise-do-Comportamento/dp/8582715153/ref=asc_df_8582715153/?tag=googleshopp00-20&linkCode=df0&hvadid=379792332146&hvpos=&hvnetw=g&hvrand=1426360179967634325&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1031811&hvtargid=pla-810907078720&psc=1) <br>
