@@ -79,7 +79,7 @@
 
 **Livro 01:** [Avaliação Psicológica: Guia de Consulta Para Estudantes e Profissionais da Psicologia](https://www.amazon.com.br/Avalia%C3%A7%C3%A3o-Psicol%C3%B3gica-Consulta-Estudantes-Profissionais/dp/8570740425/ref=asc_df_8570740425/?tag=googleshopp00-20&linkCode=df0&hvadid=379738286280&hvpos=&hvnetw=g&hvrand=16215149215920509696&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1031811&hvtargid=pla-1077765233032&psc=1) <br>
 **Livro 02:** [Avaliação Psicológica da Inteligência e da Personalidade](https://www.amazon.com.br/Avalia%C3%A7%C3%A3o-Psicol%C3%B3gica-Intelig%C3%AAncia-Personalidade-Claudio/dp/8582714874/ref=asc_df_8582714874/?tag=googleshopp00-20&linkCode=df0&hvadid=379699382131&hvpos=&hvnetw=g&hvrand=16215149215920509696&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1031811&hvtargid=pla-810013116682&psc=1) <br>
-**Livro 03:** []() <br>
+
 
 
 
