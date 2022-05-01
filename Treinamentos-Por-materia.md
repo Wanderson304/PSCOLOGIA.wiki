@@ -25,11 +25,9 @@
 02 - [Historia da Psicologia: o nascimento da psicologia como ciência](https://www.youtube.com/watch?v=XFawOTq-_Gg) <br>
 03 - [Contexto histórico do surgimento da Psicologia enquanto ciência](https://www.youtube.com/watch?v=qafjw8CkBDM) <br>
 04 - [História da Psicologia: 5 Ideias Fundamentais](https://www.youtube.com/watch?v=_nVne8iWu80) <br>
-05 - [As 7 Grandes Abordagens da Psicologia | História da Psicologia](As 7 Grandes Abordagens da Psicologia | História da Psicologia) <br>
+05 - [As 7 Grandes Abordagens da Psicologia | História da Psicologia](https://www.youtube.com/watch?v=EE8iUPMxNwA) <br>
 
 **Livro 01:** [História das Ideias Psicológicas - Coleção Psicologia Psicanalítica](https://www.amazon.com.br/Hist%C3%B3ria-das-Ideias-Psicol%C3%B3gicas-Psicanal%C3%ADtica/dp/8531201497) <br>
-
-**Metodologia de Pesquisa**
 
 **Neuropsicologia**
 
@@ -38,6 +36,8 @@
 **Avaliação Psicológica**
 
 **Psicanálise**
+
+**Metodologia de Pesquisa**
 
 **Psicologia Behaviorista**
 
