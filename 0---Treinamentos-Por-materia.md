@@ -94,6 +94,7 @@
 01 - [(Fundamentos de Psicologia Clínica) Vídeo-aula 01 (Freud, "Psicoterapia" + Significações da clínica)](https://www.youtube.com/watch?v=n07AfpYqLCU&list=PLeGifasoQys9PNSuEQy84OpbWHoU0d1TS) <br>
 02 - [Introdução à psicologia clínica contemporânea](https://www.udemy.com/course/introducao-a-psicologia-clinica-contemporanea/) <br>
 03 - [Psicologia Clínica](https://www.udemy.com/course/intervencao-psicologica-em-saude-mental/) <br>
+04 - [Psicología Clínica II](https://www.youtube.com/watch?v=otkSb4bqD04&list=PL1Bm_woHlIeSl457-QFT514JJlxdgK-Oq) <br>
 
 **Livro 01:** []() <br>
 **Livro 01:** []() <br>
