@@ -13,7 +13,7 @@
 **Avançada**
 
 5 - Pós em Neuropsicologia <br>
-6 - Pós em psicologia da saúde <br>
+6 - Pós em Psicologia da saúde <br>
 
 **Outros**
 
